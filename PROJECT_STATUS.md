@@ -1,24 +1,28 @@
 # MedFlow Agents Website - Project Status
 
-**Last Updated:** August 13, 2026  
-**Project:** medflow-practicelaunch  
-**Project ID:** prj_oouY0Woj7XIRFCe44n9Zj3BkAgPs  
-**Status:** ✅ ARCHITECTURE AUDIT COMPLETE - AWAITING DOMAIN TRANSFER
+**Last Updated:** August 29, 2026  
+**Project:** medflow-new-structure  
+**Project ID:** prj_ynYWZ2oH4ORmkVgdIsTOPLDRQCTC  
+**Status:** ✅ PRODUCTION LIVE — CORRECTED ARCHITECTURE
 
 ---
 
-## ⚠️ CRITICAL ARCHITECTURE DECISION
+## ✅ CORRECTED ARCHITECTURE (Aug 29, 2026)
 
-**Authoritative Project:** `medflow-practicelaunch`  
-**Production Domain:** `medflowagents.com` (pending transfer)  
-**Legacy Project:** `medflow-new-structure` (DO NOT USE)  
+**Authoritative Project:** `medflow-new-structure`  
+**Production Domain:** `medflowagents.com` ✅ LIVE  
+**Deprecated Project:** `medflow-practicelaunch` (DO NOT USE)  
+
+**Correction:** Previous documentation incorrectly identified `medflow-practicelaunch` as authoritative. The live site is served from `medflow-new-structure`.
 
 **See:** `PROJECT_ARCHITECTURE.md` for complete rules and guidelines.
 
 ---
 
 ## Recent Changes
-- ✅ Article #1 (Missed Call Cost Calculator) published
+- ✅ Article #3 (EMR Integration) published — August 31, 2026
+- ✅ Article #2 (HIPAA Compliance Checklist) published — August 20, 2026
+- ✅ Article #1 (Missed Call Cost Calculator) published — August 13, 2026
 - ✅ Interactive JavaScript calculator implemented
 - ✅ Article and BreadcrumbList schema markup added
 - ✅ Content brief created for Article #1

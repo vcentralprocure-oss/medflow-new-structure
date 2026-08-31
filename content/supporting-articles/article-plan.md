@@ -45,9 +45,10 @@
 
 ---
 
-## Article 3: EMR Integration for Non-Technical Practice Managers
-**Slug:** `/pages/blog/emr-integration-guide-practice-managers.html`  
-**Status:** 📝 Planned  
+## Article 3: EMR Integration for AI Intake and Triage
+**Slug:** `/pages/blog/emr-integration-ai-intake.html`  
+**Status:** ✅ Published  
+**Published Date:** August 31, 2026  
 **Priority:** Medium  
 **Target Keyword:** "EMR integration automation"
 
