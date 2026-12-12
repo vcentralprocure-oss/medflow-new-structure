@@ -113,7 +113,7 @@ It establishes MedFlow Agents as the thought leader in healthcare operations aut
 
 ### Primary CTA
 **Book your CARE Assessment™**  
-Links to: `https://calendly.com/vcentralprocure/30min`
+Links to: `https://calendar.app.google/EnckSt9Fiiar3sCYA`
 
 ### Secondary CTAs
 - Schedule a CARE Assessment (nav)

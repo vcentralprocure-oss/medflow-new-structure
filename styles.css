@@ -276,6 +276,18 @@ em, .italic-accent {
 .nav-cta {
     padding: var(--space-3) var(--space-5);
     font-size: var(--text-xs);
+    white-space: nowrap;
+}
+
+.nav-cta .cta-short { display: none; }
+
+.nav-links a,
+.nav-brand { white-space: nowrap; }
+
+@media (max-width: 1200px) {
+    .nav-cta .cta-long { display: none; }
+    .nav-cta .cta-short { display: inline; }
+    .nav-links { gap: var(--space-5); }
 }
 
 /* Section Headers */
