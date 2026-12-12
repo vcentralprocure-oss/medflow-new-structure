@@ -378,7 +378,7 @@ Create `/data/schemas/` directory with:
   ],
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+1-972-433-5696",
+    "telephone": "+1-214-414-1982",
     "contactType": "customer service",
     "availableLanguage": "English"
   }
