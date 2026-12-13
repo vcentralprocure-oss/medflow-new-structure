@@ -1284,3 +1284,11 @@ html {
 .engage-note a { color: var(--color-emerald); font-weight: 600; }
 .step-method { display: block; margin-top: var(--space-2); font-size: var(--text-xs); color: var(--color-text-faint); }
 @media (max-width: 768px) { .engage-grid { grid-template-columns: 1fr; } }
+
+/* Speaking strip (home) */
+.speaking-strip{padding:var(--space-6) 0;border-top:1px solid var(--color-border);border-bottom:1px solid var(--color-border);background:var(--color-surface-offset);}
+.speaking-strip .container{display:flex;align-items:center;justify-content:space-between;gap:var(--space-6);flex-wrap:wrap;}
+.speaking-strip p{margin:0;color:var(--color-text-muted);max-width:760px;}
+.speaking-strip strong{color:var(--color-text);}
+.speaking-link{color:var(--color-emerald-light,#3fb68b);font-weight:600;white-space:nowrap;text-decoration:none;}
+.speaking-link:hover{text-decoration:underline;}
