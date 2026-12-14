@@ -60,6 +60,11 @@
         .pill-row.fmt-pills{max-width:720px;margin-left:auto;margin-right:auto;}
         .dl-list.keynotes li{align-items:center;}
         .dl-list.keynotes h3{font-size:var(--text-lg);margin:0;}
+        .request-form{max-width:760px;margin:var(--space-6) auto 0;background:var(--color-surface);border:1px solid var(--color-border);border-radius:12px;overflow:hidden;}
+        .request-alt{text-align:center;font-size:var(--text-sm);margin-top:var(--space-4);}
+        .request-alt a,.faq-list details p a{color:var(--color-emerald-light,#3fb68b);}
+        .request-form iframe{display:block;}
+        #request{scroll-margin-top:72px;}
         .fmt-note{text-align:center;color:var(--color-text-muted);font-size:var(--text-sm);margin-top:var(--space-5);}
         .req-list{max-width:640px;margin:var(--space-6) auto 0;padding-left:1.2rem;color:var(--color-text-muted);}
         .req-list li{margin-bottom:var(--space-2);}
@@ -126,7 +131,7 @@
      "name": "How do we request a speaker?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Email hello@medflowagents.com or call (214) 414-1982."
+      "text": "Fill out the speaker request form on this page. You can also email hello@medflowagents.com or call (214) 414-1982."
      }
     }
    ]
@@ -171,7 +176,7 @@
             <span class="section-tag">Speaking</span>
             <h1>AI that gives healthcare<br><em>more time for care.</em></h1>
             <p>We prioritize speaking engagements where healthcare owners and operators are in the audience, and we're open to other engagements too, in person or online. Our talks cover how professionals and businesses use AI to grow and compete.</p>
-            <a href="mailto:hello@medflowagents.com?subject=Speaking%20inquiry" class="btn btn-primary btn-large">Request a Speaker</a>
+            <a href="#request" class="btn btn-primary btn-large">Request a Speaker</a>
             <p class="micro">In person or online • Keynotes, panels, workshops, podcasts, and more</p>
         </div></section>
 
@@ -201,21 +206,29 @@
             <p class="fmt-note">Examples: healthcare associations, chambers of commerce, business and networking groups, industry podcasts, and partner or vendor events.</p>
         </div></section>
 
-        <section class="care-band" id="faq"><div class="container">
+        <section class="care-band" id="request"><div class="container">
+            <div class="section-header"><h2>Request a speaker</h2></div>
+            <div class="request-form">
+                <iframe src="https://app.quizforma.com/speaker-inquiry-medflow-agents" title="Speaker request form" style="width:100%;height:700px;border:0;" loading="lazy"></iframe>
+            </div>
+            <p class="request-alt"><a href="https://app.quizforma.com/speaker-inquiry-medflow-agents" target="_blank" rel="noopener">Open the form in a new tab</a></p>
+        </div></section>
+
+        <section class="care-band alt" id="faq"><div class="container">
             <div class="section-header"><span class="section-tag">FAQ</span><h2>Common questions</h2></div>
             <div class="faq-list">
                 <details><summary>Does the event need to be healthcare-focused?</summary><p>No. We prioritize engagements where owners and operators from home health, senior living, or ambulatory care are in the audience, such as associations, business groups, chambers of commerce, podcasts, and partner events. We're also open to other engagements, so feel free to ask.</p></details>
                 <details><summary>Are you available for online events?</summary><p>Yes. We speak in person and online, including virtual conferences, webinars, podcasts, and remote workshops.</p></details>
                 <details><summary>What formats do you offer?</summary><p>Keynotes, panel discussions, interactive workshops, podcasts, webinars, and lunch-and-learns. If your format isn't listed, ask.</p></details>
                 <details><summary>What keynote talks do you offer?</summary><p>Our keynote talks are “Transforming Your Work: AI-Driven Growth for Professionals &amp; Businesses” and “How Smart Companies Turn AI Into Competitive Advantage.”</p></details>
-                <details><summary>How do we request a speaker?</summary><p>Email hello@medflowagents.com or call (214) 414-1982.</p></details>
+                <details><summary>How do we request a speaker?</summary><p>Fill out the <a href="#request">speaker request form</a> on this page. You can also email hello@medflowagents.com or call (214) 414-1982.</p></details>
             </div>
         </div></section>
 
         <section class="care-band care-final"><div class="container">
             <h2>Planning an event?</h2>
             <p class="section-subtitle">Email <a href="mailto:hello@medflowagents.com?subject=Speaking%20inquiry">hello@medflowagents.com</a> or call <a href="tel:+1-214-414-1982">(214) 414-1982</a>.</p>
-            <a href="mailto:hello@medflowagents.com?subject=Speaking%20inquiry" class="btn btn-primary btn-large">Request a Speaker</a>
+            <a href="#request" class="btn btn-primary btn-large">Request a Speaker</a>
             <a href="/consulting/" class="btn btn-secondary btn-large">See our consulting work</a>
         </div></section>
     </main>
