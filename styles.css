@@ -1292,3 +1292,6 @@ html {
 .speaking-strip strong{color:var(--color-text);}
 .speaking-link{color:var(--color-emerald-light,#3fb68b);font-weight:600;white-space:nowrap;text-decoration:none;}
 .speaking-link:hover{text-decoration:underline;}
+
+/* Center wrapped CTA text */
+.btn, .form-submit { text-align: center; }
